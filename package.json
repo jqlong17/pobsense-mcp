@@ -1,0 +1,44 @@
+{
+  "name": "pobsense-mcp",
+  "version": "1.0.0",
+  "description": "Open-source stdio MCP bridge for PobSense — connect Claude, Cursor, and MCP clients to your local offline macOS voice transcripts and meeting minutes.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jqlong17/pobsense-mcp.git"
+  },
+  "homepage": "https://pobbot.com/sense/",
+  "bugs": {
+    "url": "https://github.com/jqlong17/pobsense-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pobsense",
+    "transcripts",
+    "meeting-minutes",
+    "macos",
+    "local-first",
+    "claude",
+    "cursor"
+  ],
+  "bin": {
+    "pobsense-mcp": "src/index.mjs"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node tests/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  }
+}
